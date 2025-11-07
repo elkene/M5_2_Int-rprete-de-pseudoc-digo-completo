@@ -1,0 +1,20 @@
+inicio-programa
+    variables: contador, limite, suma
+
+    limite = 5
+    contador = 1
+    suma = 0
+
+    mientras (contador <= limite)
+        suma = suma + contador
+        contador = contador + 1
+    fin-mientras
+
+    escribir "La suma de 1 a ", limite, " es: ", suma
+
+    si (suma > 10) entonces
+        escribir "La suma es mayor que 10"
+    fin-si
+
+    escribir "Fin del programa"
+fin-programa
