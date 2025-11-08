@@ -43,17 +43,17 @@ public class PruebaInterprete {
     }
 
     private static String LeerPrograma(String nombre){
-        String entrada="";
+        StringBuilder entrada= new StringBuilder();
 
         try {
             FileReader reader=new FileReader(nombre);
             int caracter;
 
             while((caracter=reader.read()) != -1)
-                entrada+=(char) caracter;
+                entrada.append((char) caracter);
 
             reader.close();
-            return entrada;
+            return entrada.toString();
 
         } catch (IOException e) {
             return "";
