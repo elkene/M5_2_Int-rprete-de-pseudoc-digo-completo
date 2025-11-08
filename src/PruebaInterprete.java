@@ -35,6 +35,7 @@ public class PruebaInterprete {
             System.out.println(t);
         }
 
+
         System.out.println("\n*** Ejecución del programa ***\n");
 
         PseudoInterprete interprete = new PseudoInterprete(ts);
